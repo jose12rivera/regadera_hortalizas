@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "regadera_hortalizas", "regadera_hortalizas.pyproj", "{5CE342A9-83A6-421E-B2D7-BA8177FBA313}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5CE342A9-83A6-421E-B2D7-BA8177FBA313}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5CE342A9-83A6-421E-B2D7-BA8177FBA313}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7A913DE6-2E5D-4B8A-8A48-E0B5CE3434D5}
+	EndGlobalSection
+EndGlobal
